@@ -72,6 +72,7 @@ CodeResourceHub/
 - **Learning Platforms:** [freeCodeCamp](https://www.freecodecamp.org/), [GeeksforGeeks](https://www.geeksforgeeks.org/), [W3Schools](https://www.w3schools.com/)  
 - **YouTube Channels:** Traversy Media, Fireship, Bro Code, Tech With Tim  
 - **Free Courses:** Coursera, edX, MIT OCW, Udemy Free Courses  
+- **JSON debugging:** [Common JSON Parse Errors and How to Fix Them](https://bestjson.com/learn/fix-json-parse-errors) — Short reference for diagnosing syntax errors and reviewing repairs to API data.
 
 📄 Refer: [`Resources/`](./Resources)
 
